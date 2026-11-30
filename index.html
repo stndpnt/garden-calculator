@@ -16,7 +16,7 @@
 .density-reference{margin-top:18px}.density-reference h3{margin-bottom:14px}.density-table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:.92rem}.density-table th{background:#edf3e9;color:#536759;text-align:left;font-size:.81rem;font-weight:700;padding:12px 15px;line-height:1.35}.density-table th:last-child{width:38%;text-align:center}.density-table td{padding:10px 15px;border-top:1px solid #e3e9e0;vertical-align:middle}.density-table tr:nth-child(even) td{background:#f8faf7}.density-table td:last-child{text-align:center;font-weight:650;color:var(--green);font-variant-numeric:tabular-nums}.density-reference .footnote{margin-top:13px}@media screen and (max-width:580px){.density-table{font-size:.86rem}.density-table td,.density-table th{padding:10px 9px}.density-table th{font-size:.75rem}.density-table th:last-child{width:39%}}
 .density-reference .reference-intro{font-size:.86rem;color:var(--muted);margin:0 0 13px}.density-table .density-group th{background:#e3eddf;color:#355441;letter-spacing:.015em;font-weight:750;text-align:left;width:auto;border-top:1px solid #d7e1d4;padding:10px 15px}.density-table .latin{display:block;font-size:.75rem;color:var(--muted);font-style:italic;line-height:1.3;margin-top:2px;text-decoration:none}.density-table .plant-row td{vertical-align:middle}@media screen and (max-width:580px){.density-table .density-group th{padding:9px}.density-table .latin{font-size:.71rem}}
 .density-reference .reference-source{font-size:.82rem;margin:0 0 15px}.density-reference .reference-source a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.density-detail{display:block;font-size:.72rem;font-weight:400;line-height:1.3;color:var(--muted);margin-top:3px;white-space:normal}
-.analytics-consent{background:#edf3e9;border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin:0 0 18px;font-size:.86rem;color:var(--muted)}.analytics-consent[hidden]{display:none}.analytics-consent strong{display:block;color:var(--ink);margin-bottom:4px}.analytics-consent p{margin:0}.analytics-consent .actions{margin-top:10px}.analytics-consent .btn{font-size:.82rem;padding:8px 12px}.footer .privacy-settings{font:inherit;background:none;border:0;color:var(--green);text-decoration:underline;text-underline-offset:2px;padding:0;cursor:pointer}.footer .privacy-settings[hidden]{display:none}@media print{.analytics-consent,.privacy-settings{display:none!important}}
+.analytics-consent{background:#edf3e9;border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin:0 0 18px;font-size:.86rem;color:var(--muted)}.analytics-consent[hidden]{display:none}.analytics-preferences{max-width:1068px;margin:0 auto 22px}@media screen and (max-width:1120px){.analytics-preferences{margin-left:26px;margin-right:26px}}@media screen and (max-width:580px){.analytics-preferences{margin-left:14px;margin-right:14px}}.analytics-consent #analytics-status{margin-top:8px}.analytics-consent strong{display:block;color:var(--ink);margin-bottom:4px}.analytics-consent p{margin:0}.analytics-consent .actions{margin-top:10px}.analytics-consent .btn{font-size:.82rem;padding:8px 12px}.footer .privacy-settings{font:inherit;background:none;border:0;color:var(--green);text-decoration:underline;text-underline-offset:2px;padding:0;cursor:pointer}.footer .privacy-settings[hidden]{display:none}@media print{.analytics-consent,.privacy-settings{display:none!important}}
 </style>
 </head>
 <body>
@@ -26,11 +26,6 @@
 <svg class="botanical" viewBox="0 0 330 260" fill="none" stroke="#c7e0b5" stroke-width="1.3"><path d="M333 252C234 219 189 123 160 18M299 215C257 157 264 83 289-10M252 182C197 168 106 161 55 103M278 201C204 226 141 215 75 239"/><path d="M175 65C123 31 106 41 89 23c8 42 35 65 86 42ZM192 111C188 55 221 31 224 10c17 47 5 80-32 101ZM211 145C171 104 120 126 98 97c12 45 65 62 113 48ZM238 178C224 119 244 90 256 70c21 48 13 83-18 108ZM268 204C221 178 172 193 143 180c19 32 76 43 125 24ZM282 108C315 72 313 31 306 9c-30 34-32 67-24 99ZM268 150c-34-33-49-67-48-92 36 32 55 64 48 92ZM145 160c-25-43-48-53-85-53 13 32 47 56 85 53ZM180 216c-25-36-60-43-99-30 26 24 63 34 99 30ZM149 224c-34 39-63 34-98 39 24-32 59-38 98-39Z"/></svg>
 </div></header>
 <main class="shell">
-<aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-title" hidden>
-<strong id="analytics-title">Допоможіть покращити калькулятор</strong>
-<p>За вашою згодою Google Analytics використовує аналітичні cookies та збирає статистику відвідувань, пристроїв, приблизного місцезнаходження й дій у застосунку. Введені назви рослин, площі, кількість і ціни не передаються. Калькулятор працює і без аналітики. <a href="https://policies.google.com/privacy?hl=uk" target="_blank" rel="noopener noreferrer">Конфіденційність Google</a>.</p>
-<div class="actions"><button type="button" class="btn primary" id="analytics-accept">Дозволити статистику</button><button type="button" class="btn" id="analytics-decline">Відмовитися</button></div>
-</aside>
 <nav class="nav" role="tablist" aria-label="Режим розрахунку">
 <button class="tab" id="tab-layers" role="tab" aria-selected="true" aria-controls="layers" data-tab="layers"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>Нижній ярус</button>
 <button class="tab" id="tab-spacing" role="tab" aria-selected="false" aria-controls="spacing" data-tab="spacing"><svg viewBox="0 0 24 24"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 5h10M5 7v10"/></svg>За кроком</button>
@@ -124,7 +119,14 @@
 <div class="card"><p class="budget-info"><strong>Назви рослин, кількість і ціни можна редагувати.</strong> Натисніть на поле «Вид / назва» та впишіть свою назву рослини (наприклад, замість «Рослини нижнього ярусу»). Результати додаються окремими позиціями — перевіряйте, щоб один і той самий розрахунок не був внесений двічі.</p><div class="table-wrap"><table class="grid-table"><thead><tr><th>Вид / назва</th><th>Кількість, шт.</th><th>Ціна, грн/шт.</th><th>Сума, грн</th><th><span class="visually-hidden">Видалити</span></th></tr></thead><tbody id="b-rows"></tbody></table></div><div class="actions"><button class="btn add-btn" id="b-add">＋ Додати позицію</button><button class="minor" id="b-clear" type="button" aria-controls="b-clear-confirmation" aria-expanded="false">Очистити кошторис</button></div><div class="notice" id="b-clear-confirmation" hidden role="group" aria-labelledby="b-clear-question"><div id="b-clear-question">Видалити всі позиції кошторису?</div><div class="actions"><button type="button" class="btn" id="b-clear-yes">Так, очистити</button><button type="button" class="btn" id="b-clear-no">Скасувати</button></div></div><div class="sumline"><div class="sumitem"><span class="caption">Позицій</span><strong id="b-items">0</strong></div><div class="sumitem"><span class="caption">Рослин</span><strong id="b-count">0 шт.</strong></div><div class="sumitem emph"><span class="caption">Загальна вартість</span><strong id="b-total">0 грн</strong></div></div><div class="notice" id="b-warning" hidden></div><p class="footnote">Не включено доставку, висадку, субстрат та інші роботи. За потреби додайте їх окремими позиціями.</p><div class="actions"><button class="btn primary" id="b-export">Завантажити CSV</button><button class="btn" id="b-print">Друк / PDF</button></div></div>
 </section>
 </main>
-<footer class="footer"><p>Garden Calculator · Версія 1.11</p><p>Дані розрахунків зберігаються в цьому браузері. <button type="button" class="privacy-settings" id="analytics-settings" hidden>Налаштування аналітики</button></p></footer>
+<footer class="footer"><p>Garden Calculator · Версія 1.12</p><p>Дані розрахунків зберігаються в цьому браузері. <button type="button" class="privacy-settings" id="analytics-settings" hidden>Налаштування аналітики</button></p></footer>
+<aside class="analytics-consent analytics-preferences" id="analytics-consent" aria-labelledby="analytics-title" hidden>
+<strong id="analytics-title">Налаштування аналітики</strong>
+<p>За замовчуванням Google Analytics працює в обмеженому режимі без аналітичних cookies. Повна статистика з cookies — лише за вашою згодою. Введені назви рослин, площі, кількість і ціни не додаються до подій аналітики. <a href="https://policies.google.com/privacy?hl=uk" target="_blank" rel="noopener noreferrer">Конфіденційність Google</a>.</p>
+<p id="analytics-status" class="footnote" aria-live="polite"></p>
+<div class="actions"><button type="button" class="btn primary" id="analytics-accept">Дозволити cookies</button><button type="button" class="btn" id="analytics-limited">Без cookies</button><button type="button" class="btn" id="analytics-decline">Вимкнути аналітику</button><button type="button" class="minor" id="analytics-close">Закрити</button></div>
+</aside>
+
 <div id="toast" role="status" class="toast" hidden></div>
 <script>
 (function(){
@@ -191,7 +193,7 @@ $("m-print").addEventListener("click",()=>window.print());$("b-print").addEventL
 renderMixed();renderBudget();recalc();show(state.tab);
 })();
 </script>
-<!-- Google Analytics 4: основний режим згоди — тег завантажується лише після дозволу. -->
+<!-- Google Analytics 4: режим без cookies за замовчуванням; згода на cookies лише явна. -->
 <script>
 (function(){
 "use strict";
@@ -201,7 +203,7 @@ const byId=id=>document.getElementById(id), box=byId("analytics-consent"), setti
 const consentDefaults={analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"};
 const sectionEvents={layers:"view_layers",spacing:"view_spacing",mixed:"view_mixed",budget:"view_budget"};
 const actionEvents={"l-to-mixed":"open_mixed_from_layers","m-from-layer":"use_layers_area","l-to-budget":"add_mono_to_budget","s-to-budget":"add_spacing_to_budget","m-to-budget":"add_mixed_to_budget","b-add":"add_budget_item","m-export":"export_mixed_csv","b-export":"export_budget_csv","m-print":"print_mixed","b-print":"print_budget"};
-let allowed=false,loaded=false,lastSection="";
+let allowed=false,loaded=false,lastSection="",mode="limited";
 const read=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
 const remember=value=>{try{localStorage.setItem(KEY,value);return true}catch(e){return false}};
 function track(name){if(allowed&&loaded&&name&&typeof window.gtag==="function")window.gtag("event",name,{send_to:MID});}
@@ -210,13 +212,13 @@ function trackSection(){
  if(!allowed||section===lastSection||!sectionEvents[section])return;
  lastSection=section;track(sectionEvents[section]);
 }
-function start(){
- allowed=true;window["ga-disable-"+MID]=false;
- if(loaded){window.gtag("consent","update",{...consentDefaults,analytics_storage:"granted"});lastSection="";trackSection();return;}
+function start(nextMode){
+ mode=nextMode;allowed=true;window["ga-disable-"+MID]=false;
+ const consent={...consentDefaults,analytics_storage:mode==="granted"?"granted":"denied"};
+ if(loaded){window.gtag("consent","update",consent);lastSection="";trackSection();return;}
  window.dataLayer=window.dataLayer||[];
  window.gtag=function(){window.dataLayer.push(arguments);};
- window.gtag("consent","default",consentDefaults);
- window.gtag("consent","update",{...consentDefaults,analytics_storage:"granted"});
+ window.gtag("consent","default",consent);
  window.gtag("js",new Date());
  window.gtag("config",MID,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
  const tag=document.createElement("script");tag.async=true;tag.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(MID);document.head.appendChild(tag);
@@ -230,14 +232,34 @@ function removeAnalyticsCookies(){
   document.cookie=name+"=; Max-Age=0; path="+path+"; domain="+location.hostname;
  }
 }
-byId("analytics-accept").addEventListener("click",()=>{remember("granted");box.hidden=true;start();});
-byId("analytics-decline").addEventListener("click",()=>{
- allowed=false;window["ga-disable-"+MID]=true;
- const saved=remember("denied");box.hidden=true;lastSection="";
- if(loaded){removeAnalyticsCookies();if(saved)location.reload();}
-});
+function status(){
+ byId("analytics-status").textContent=mode==="granted"?"Поточний режим: аналітика з cookies.":mode==="denied"?"Поточний режим: аналітику вимкнено.":"Поточний режим: обмежена аналітика без cookies.";
+}
+function closeSettings(){box.hidden=true;settings.setAttribute("aria-expanded","false");}
+function setMode(next){
+ const previous=mode;const saved=remember(next);closeSettings();
+ if(next==="denied"){
+  mode=next;allowed=false;window["ga-disable-"+MID]=true;lastSection="";removeAnalyticsCookies();
+  if(loaded&&saved){location.reload();return;}
+ }else if(next==="limited"&&previous==="granted"&&loaded&&saved){
+  window["ga-disable-"+MID]=true;allowed=false;removeAnalyticsCookies();location.reload();return;
+ }else{
+  if(next==="limited")removeAnalyticsCookies();
+  start(next);
+ }
+ status();
+}
+byId("analytics-accept").addEventListener("click",()=>setMode("granted"));
+byId("analytics-limited").addEventListener("click",()=>setMode("limited"));
+byId("analytics-decline").addEventListener("click",()=>setMode("denied"));
+byId("analytics-close").addEventListener("click",()=>{closeSettings();settings.focus()});
 settings.hidden=false;
-settings.addEventListener("click",()=>{box.hidden=false;box.scrollIntoView({block:"center",behavior:"smooth"});byId("analytics-accept").focus({preventScroll:true});});
+settings.setAttribute("aria-controls","analytics-consent");
+settings.setAttribute("aria-expanded","false");
+settings.addEventListener("click",()=>{
+ if(!box.hidden){closeSettings();return;}
+ status();box.hidden=false;settings.setAttribute("aria-expanded","true");box.scrollIntoView({block:"center",behavior:"smooth"});byId("analytics-accept").focus({preventScroll:true});
+});
 document.addEventListener("click",event=>{
  const button=event.target.closest("button[id]");
  if(button&&!button.disabled&&actionEvents[button.id])track(actionEvents[button.id]);
@@ -246,9 +268,10 @@ const tabs=document.querySelectorAll("[data-tab]");
 const observer=new MutationObserver(trackSection);
 tabs.forEach(tab=>observer.observe(tab,{attributes:true,attributeFilter:["aria-selected"]}));
 const preference=read();
-if(preference==="granted")start();
-else if(preference==="denied"){window["ga-disable-"+MID]=true;box.hidden=true;}
-else box.hidden=false;
+if(preference==="denied"){mode="denied";window["ga-disable-"+MID]=true;removeAnalyticsCookies();}
+else if(preference==="granted")start("granted");
+else {removeAnalyticsCookies();start("limited");}
+status();closeSettings();
 })();
 </script>
 </body>
