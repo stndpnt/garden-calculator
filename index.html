@@ -16,7 +16,7 @@
 .density-reference{margin-top:18px}.density-reference h3{margin-bottom:14px}.density-table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:.92rem}.density-table th{background:#edf3e9;color:#536759;text-align:left;font-size:.81rem;font-weight:700;padding:12px 15px;line-height:1.35}.density-table th:last-child{width:38%;text-align:center}.density-table td{padding:10px 15px;border-top:1px solid #e3e9e0;vertical-align:middle}.density-table tr:nth-child(even) td{background:#f8faf7}.density-table td:last-child{text-align:center;font-weight:650;color:var(--green);font-variant-numeric:tabular-nums}.density-reference .footnote{margin-top:13px}@media screen and (max-width:580px){.density-table{font-size:.86rem}.density-table td,.density-table th{padding:10px 9px}.density-table th{font-size:.75rem}.density-table th:last-child{width:39%}}
 .density-reference .reference-intro{font-size:.86rem;color:var(--muted);margin:0 0 13px}.density-table .density-group th{background:#e3eddf;color:#355441;letter-spacing:.015em;font-weight:750;text-align:left;width:auto;border-top:1px solid #d7e1d4;padding:10px 15px}.density-table .latin{display:block;font-size:.75rem;color:var(--muted);font-style:italic;line-height:1.3;margin-top:2px;text-decoration:none}.density-table .plant-row td{vertical-align:middle}@media screen and (max-width:580px){.density-table .density-group th{padding:9px}.density-table .latin{font-size:.71rem}}
 .density-reference .reference-source{font-size:.82rem;margin:0 0 15px}.density-reference .reference-source a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.density-detail{display:block;font-size:.72rem;font-weight:400;line-height:1.3;color:var(--muted);margin-top:3px;white-space:normal}
-.analytics-consent{background:#edf3e9;border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin:0 0 18px;font-size:.86rem;color:var(--muted)}.analytics-consent[hidden]{display:none}.analytics-preferences{max-width:1068px;margin:0 auto 22px}@media screen and (max-width:1120px){.analytics-preferences{margin-left:26px;margin-right:26px}}@media screen and (max-width:580px){.analytics-preferences{margin-left:14px;margin-right:14px}}.analytics-consent #analytics-status{margin-top:8px}.analytics-consent strong{display:block;color:var(--ink);margin-bottom:4px}.analytics-consent p{margin:0}.analytics-consent .actions{margin-top:10px}.analytics-consent .btn{font-size:.82rem;padding:8px 12px}.footer .privacy-settings{font:inherit;background:none;border:0;color:var(--green);text-decoration:underline;text-underline-offset:2px;padding:0;cursor:pointer}.footer .privacy-settings[hidden]{display:none}@media print{.analytics-consent,.privacy-settings{display:none!important}}
+.analytics-consent{position:fixed;z-index:100;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(1068px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:16px;background:#edf3e9;border:1px solid #cbdac5;border-radius:12px;padding:12px 15px;margin:0;font-size:.85rem;color:var(--muted);box-shadow:0 5px 24px #243e3525}.analytics-consent[hidden]{display:none}.analytics-consent strong{display:block;color:var(--ink);margin-bottom:3px}.analytics-consent p{margin:0}.analytics-consent a{color:var(--green);text-decoration:underline;text-underline-offset:2px}.analytics-consent #analytics-status{margin-top:6px}.analytics-consent .actions{margin:0;flex-shrink:0;gap:8px}.analytics-consent .btn{font-size:.82rem;padding:9px 12px;white-space:nowrap}.footer .privacy-settings{font:inherit;background:none;border:0;color:var(--green);text-decoration:underline;text-underline-offset:2px;padding:0;cursor:pointer}.footer .privacy-settings[hidden]{display:none}body:has(#analytics-consent:not([hidden])){padding-bottom:145px}@media screen and (max-width:800px){.analytics-consent{display:block;bottom:calc(8px + env(safe-area-inset-bottom,0px))}.analytics-consent .actions{margin-top:9px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.analytics-consent .btn{white-space:normal;min-height:42px}body:has(#analytics-consent:not([hidden])){padding-bottom:200px}}@media print{.analytics-consent,.privacy-settings{display:none!important}body:has(#analytics-consent:not([hidden])){padding-bottom:0}}
 </style>
 </head>
 <body>
@@ -119,12 +119,13 @@
 <div class="card"><p class="budget-info"><strong>Назви рослин, кількість і ціни можна редагувати.</strong> Натисніть на поле «Вид / назва» та впишіть свою назву рослини (наприклад, замість «Рослини нижнього ярусу»). Результати додаються окремими позиціями — перевіряйте, щоб один і той самий розрахунок не був внесений двічі.</p><div class="table-wrap"><table class="grid-table"><thead><tr><th>Вид / назва</th><th>Кількість, шт.</th><th>Ціна, грн/шт.</th><th>Сума, грн</th><th><span class="visually-hidden">Видалити</span></th></tr></thead><tbody id="b-rows"></tbody></table></div><div class="actions"><button class="btn add-btn" id="b-add">＋ Додати позицію</button><button class="minor" id="b-clear" type="button" aria-controls="b-clear-confirmation" aria-expanded="false">Очистити кошторис</button></div><div class="notice" id="b-clear-confirmation" hidden role="group" aria-labelledby="b-clear-question"><div id="b-clear-question">Видалити всі позиції кошторису?</div><div class="actions"><button type="button" class="btn" id="b-clear-yes">Так, очистити</button><button type="button" class="btn" id="b-clear-no">Скасувати</button></div></div><div class="sumline"><div class="sumitem"><span class="caption">Позицій</span><strong id="b-items">0</strong></div><div class="sumitem"><span class="caption">Рослин</span><strong id="b-count">0 шт.</strong></div><div class="sumitem emph"><span class="caption">Загальна вартість</span><strong id="b-total">0 грн</strong></div></div><div class="notice" id="b-warning" hidden></div><p class="footnote">Не включено доставку, висадку, субстрат та інші роботи. За потреби додайте їх окремими позиціями.</p><div class="actions"><button class="btn primary" id="b-export">Завантажити CSV</button><button class="btn" id="b-print">Друк / PDF</button></div></div>
 </section>
 </main>
-<footer class="footer"><p>Garden Calculator · Версія 1.12</p><p>Дані розрахунків зберігаються в цьому браузері. <button type="button" class="privacy-settings" id="analytics-settings" hidden>Налаштування аналітики</button></p></footer>
-<aside class="analytics-consent analytics-preferences" id="analytics-consent" aria-labelledby="analytics-title" hidden>
-<strong id="analytics-title">Налаштування аналітики</strong>
-<p>За замовчуванням Google Analytics працює в обмеженому режимі без аналітичних cookies. Повна статистика з cookies — лише за вашою згодою. Введені назви рослин, площі, кількість і ціни не додаються до подій аналітики. <a href="https://policies.google.com/privacy?hl=uk" target="_blank" rel="noopener noreferrer">Конфіденційність Google</a>.</p>
-<p id="analytics-status" class="footnote" aria-live="polite"></p>
-<div class="actions"><button type="button" class="btn primary" id="analytics-accept">Дозволити cookies</button><button type="button" class="btn" id="analytics-limited">Без cookies</button><button type="button" class="btn" id="analytics-decline">Вимкнути аналітику</button><button type="button" class="minor" id="analytics-close">Закрити</button></div>
+<footer class="footer"><p>Garden Calculator · Версія 1.15</p><p>Дані розрахунків зберігаються в цьому браузері. Статистика відвідувань — Cloudflare Web Analytics (без аналітичних cookies). <button type="button" class="privacy-settings" id="analytics-settings" hidden>Налаштування аналітики</button></p></footer>
+
+<aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-title" hidden>
+<div class="analytics-copy"><strong id="analytics-title">Налаштування аналітики</strong>
+<p>Cloudflare рахує відвідування без cookies. Дозвольте cookies Google Analytics для детальнішої статистики або продовжіть без них. <a href="https://policies.google.com/privacy?hl=uk" target="_blank" rel="noopener noreferrer">Конфіденційність Google</a>.</p>
+<p id="analytics-status" class="footnote" aria-live="polite" hidden></p></div>
+<div class="actions"><button type="button" class="btn" id="analytics-accept">Дозволити cookies</button><button type="button" class="btn" id="analytics-limited">Без cookies</button></div>
 </aside>
 
 <div id="toast" role="status" class="toast" hidden></div>
@@ -197,7 +198,7 @@ renderMixed();renderBudget();recalc();show(state.tab);
 <script>
 (function(){
 "use strict";
-const MID="G-X27HL10J5D", KEY="garden-calculator-analytics-consent-v1";
+const MID="G-X27HL10J5D", KEY="garden-calculator-analytics-consent-v1", PROMPT_KEY="garden-calculator-analytics-prompt-v115";
 if(location.protocol!=="https:"&&location.protocol!=="http:")return;
 const byId=id=>document.getElementById(id), box=byId("analytics-consent"), settings=byId("analytics-settings");
 const consentDefaults={analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"};
@@ -205,7 +206,8 @@ const sectionEvents={layers:"view_layers",spacing:"view_spacing",mixed:"view_mix
 const actionEvents={"l-to-mixed":"open_mixed_from_layers","m-from-layer":"use_layers_area","l-to-budget":"add_mono_to_budget","s-to-budget":"add_spacing_to_budget","m-to-budget":"add_mixed_to_budget","b-add":"add_budget_item","m-export":"export_mixed_csv","b-export":"export_budget_csv","m-print":"print_mixed","b-print":"print_budget"};
 let allowed=false,loaded=false,lastSection="",mode="limited";
 const read=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
-const remember=value=>{try{localStorage.setItem(KEY,value);return true}catch(e){return false}};
+const promptSeen=()=>{try{return localStorage.getItem(PROMPT_KEY)==="yes"}catch(e){return false}};
+const remember=value=>{try{localStorage.setItem(KEY,value);localStorage.setItem(PROMPT_KEY,"yes");return true}catch(e){return false}};
 function track(name){if(allowed&&loaded&&name&&typeof window.gtag==="function")window.gtag("event",name,{send_to:MID});}
 function trackSection(){
  const section=document.querySelector('[data-tab][aria-selected="true"]')?.dataset.tab;
@@ -233,15 +235,13 @@ function removeAnalyticsCookies(){
  }
 }
 function status(){
- byId("analytics-status").textContent=mode==="granted"?"Поточний режим: аналітика з cookies.":mode==="denied"?"Поточний режим: аналітику вимкнено.":"Поточний режим: обмежена аналітика без cookies.";
+ const statusEl=byId("analytics-status");statusEl.hidden=read()===null;
+ statusEl.textContent=mode==="granted"?"Поточний режим: аналітика з cookies.":mode==="denied"?"Попередній вибір: Google Analytics не активовано.":"Поточний режим: обмежена аналітика без cookies.";
 }
 function closeSettings(){box.hidden=true;settings.setAttribute("aria-expanded","false");}
 function setMode(next){
  const previous=mode;const saved=remember(next);closeSettings();
- if(next==="denied"){
-  mode=next;allowed=false;window["ga-disable-"+MID]=true;lastSection="";removeAnalyticsCookies();
-  if(loaded&&saved){location.reload();return;}
- }else if(next==="limited"&&previous==="granted"&&loaded&&saved){
+ if(next==="limited"&&previous==="granted"&&loaded&&saved){
   window["ga-disable-"+MID]=true;allowed=false;removeAnalyticsCookies();location.reload();return;
  }else{
   if(next==="limited")removeAnalyticsCookies();
@@ -251,14 +251,12 @@ function setMode(next){
 }
 byId("analytics-accept").addEventListener("click",()=>setMode("granted"));
 byId("analytics-limited").addEventListener("click",()=>setMode("limited"));
-byId("analytics-decline").addEventListener("click",()=>setMode("denied"));
-byId("analytics-close").addEventListener("click",()=>{closeSettings();settings.focus()});
 settings.hidden=false;
 settings.setAttribute("aria-controls","analytics-consent");
 settings.setAttribute("aria-expanded","false");
 settings.addEventListener("click",()=>{
  if(!box.hidden){closeSettings();return;}
- status();box.hidden=false;settings.setAttribute("aria-expanded","true");box.scrollIntoView({block:"center",behavior:"smooth"});byId("analytics-accept").focus({preventScroll:true});
+ status();box.hidden=false;settings.setAttribute("aria-expanded","true");byId("analytics-accept").focus({preventScroll:true});
 });
 document.addEventListener("click",event=>{
  const button=event.target.closest("button[id]");
@@ -271,8 +269,11 @@ const preference=read();
 if(preference==="denied"){mode="denied";window["ga-disable-"+MID]=true;removeAnalyticsCookies();}
 else if(preference==="granted")start("granted");
 else {removeAnalyticsCookies();start("limited");}
-status();closeSettings();
+status();
+if(preference==="denied"||((preference==="granted"||preference==="limited")&&promptSeen()))closeSettings();
+else {byId("analytics-status").hidden=true;box.hidden=false;settings.setAttribute("aria-expanded","true");}
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "21f221b9ddc04258b3902947bf805ca3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
